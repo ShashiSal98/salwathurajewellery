@@ -3,6 +3,7 @@ import { Navbar } from "./components/Navbar";
 import { Hero } from "./components/Hero";
 import { PriceTicker, PriceBanner } from "./components/PriceTicker";
 import { Collections } from "./components/Collections";
+import { Workshop } from "./components/Workshop";
 import { About } from "./components/About";
 import { Services } from "./components/Services";
 import { Gallery } from "./components/Gallery";
@@ -30,10 +31,12 @@ function AppContent() {
       <Gallery />
       <Testimonials />
       <Catalogues />
+      <Workshop />
       <Contact />
       <Footer />
       <SocialFloatingButtons />
       <ScrollToTop />
+      
     </div>
   );
 }

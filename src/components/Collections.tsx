@@ -127,7 +127,7 @@ const goldProducts: Product[] = [
   },
   {
     id: 43, name: "Gold Nest Ring", category: "Rings", price: "LKR 110,000",
-    description: "V-shaped chevron 22K gold ring delicately lined with embedded shimmering micro-crystals along its front ridge.",
+    description: "A stunning, textured 22k yellow gold ring inspired by the intricate beauty of a nature-made nest.",
     image: "/assets/images/SJ r21 1.png",
     images: [
       "/assets/images/SJ r21 1.png",

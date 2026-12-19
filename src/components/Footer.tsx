@@ -107,7 +107,7 @@ export function Footer() {
             </p>
             <p className="font-montserrat text-xs text-white/20 mt-1">
               Designed by  <a
-                href="www.stechsolution.lk"
+                href="https://www.stechsolution.lk/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-white/40 transition-colors"
