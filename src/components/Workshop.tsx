@@ -136,7 +136,7 @@ export function Workshop() {
 
   return (
     <section
-      id="workshops"
+      id="workshop"
       className="py-20 bg-gradient-to-b from-black/90 to-gray-500/60"
     >
       <div className="max-w-6xl mx-auto px-4">
