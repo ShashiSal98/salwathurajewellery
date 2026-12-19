@@ -73,7 +73,7 @@ const navItems: NavItem[] = [
   },
     { name: "About", href: "#about" },
   { name: "Catalogues", href: "#catalogues" },
-  { name: "Join a Workshop", href: "#workshops" },
+  { name: "Join a Workshop", href: "#workshop" },
   // { name: "Contact", href: "#contact" },
 ];
 
